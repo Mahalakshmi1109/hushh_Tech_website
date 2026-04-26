@@ -262,6 +262,31 @@ export default function HomePage() {
           </HushhTechCta>
         </section>
 
+        {/* ── Outreach: Radio & College Visits ── */}
+<section>
+  <p className="text-[10px] uppercase tracking-[0.2em] text-gray-400 mb-2 font-medium">
+    Outreach
+  </p>
+
+  <h2
+    className="text-2xl font-medium mb-4 tracking-tight font-serif"
+    style={playfair}
+  >
+    Visits to Radio Stations and Colleges
+  </h2>
+
+  <p className="text-gray-500 text-sm font-light leading-relaxed mb-4">
+    We have actively engaged with radio stations and colleges to expand outreach,
+    connect with communities, and promote collaboration opportunities.
+  </p>
+
+  <ul className="list-disc ml-5 text-gray-500 text-sm font-light space-y-1">
+    <li>Conducted awareness sessions through radio platforms</li>
+    <li>Visited colleges to connect with students and innovators</li>
+    <li>Built partnerships for future initiatives</li>
+  </ul>
+</section>
+
         {/* ── Disclaimer ── */}
         <footer className="mb-8">
           <p
